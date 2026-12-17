@@ -11,7 +11,7 @@ You can install Fess Theme at [Plugin](https://fess.codelibs.org/13.3/admin/plug
 
 ### Configuration
 
-To use an installed theme, for exmaples, set `Host:localhost:8080=simple` to [VirtualHost](https://fess.codelibs.org/13.3/admin/general-guide.html#virtual-hosts) of General Configuration, and then add `simple` to [VirtualHost](https://fess.codelibs.org/13.3/admin/webconfig-guide.html#virtual-hosts) of Crawling Configuration.
+To use an installed theme, for example, set `Host:localhost:8080=simple` to [VirtualHost](https://fess.codelibs.org/13.3/admin/general-guide.html#virtual-hosts) of General Configuration, and then add `simple` to [VirtualHost](https://fess.codelibs.org/13.3/admin/webconfig-guide.html#virtual-hosts) of Crawling Configuration.
 
 ## Others
 
