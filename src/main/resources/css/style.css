@@ -244,6 +244,12 @@ main.container {
   margin-bottom: 1em;
 }
 
+.mainLogo img,
+.main-logo img {
+  max-width: 280px;
+  max-height: 60px;
+}
+
 .searchButtonBox,
 .search-button-box {
   margin-top: 1em;
@@ -1422,7 +1428,8 @@ p.text-truncate {
   /* Smaller logo on mobile */
   .mainLogo img,
   .main-logo img {
-    width: 200px;
+    max-width: 200px;
+    max-height: 50px;
   }
 
   /* Reduced search form margin */
